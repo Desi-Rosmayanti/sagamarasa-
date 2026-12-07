@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeri & Suasana — Sagama Rasa</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-[#3B5249] text-[#F9F5F0] font-['DM_Sans'] antialiased">
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="sticky top-0 z-50 bg-[#3B5249]/95 backdrop-blur-md border-b border-[#F9F5F0]/15 px-6 md:px-16 py-4 shadow-sm">
+    <div class="max-w-7xl mx-auto flex justify-between items-center mb-4">
+      
+      <!-- LOGO & BRAND -->
+      <a href="#home" class="flex items-center gap-3.5 group">
+        <img 
+          src="image/logo.jpeg" 
+          alt="Logo Sagama Rasa" 
+          class="w-11 h-11 object-cover rounded-full border-2 border-[#F9F5F0]/80 shadow-sm group-hover:scale-105 transition-transform"
+        >
+        <div class="leading-tight">
+          <h1 class="text-xl md:text-2xl font-bold tracking-tight text-[#F2994A]">
+            Sagama <span class="text-[#F9F5F0]">RASA</span>
+          </h1>
+          <p class="text-[10px] tracking-widest uppercase text-[#C9D6D0] hidden sm:block">
+            Authentic Taste
+          </p>
+        </div>
+      </a>
+    
+     <!-- MENU 5 HALAMAN -->
+      <div class="hidden lg:flex items-center gap-7 text-sm font-medium">
+        <a href="index.html" class="text-[#eee5d9] font-bold border-b-2 border-[#D97736] pb-1">Beranda</a>
+        <a href="produk.html" class="hover:text-[#D97736] transition">Daftar Menu</a>
+        <a href="galery.html" class="hover:text-[#D97736] transition">Galeri & Suasana</a>
+        <a href="promo.html" class="hover:text-[#D97736] transition">Promo & Cerita Rasa</a>
+        <a href="tentang.html" class="hover:text-[#D97736] transition">Tentang Kami</a>
+      </div>
+
+      <!-- TOMBOL CEPAT RESERVASI -->
+      <div class="flex items-center gap-3">
+        <a href="https://wa.me/6282125689589?text=Halo%20Sagama%20Rasa,%20saya%20ingin%20bertanya%20informasi%20dan%20reservasi"
+              target="_blank"
+          class="bg-[#D97736] hover:bg-[#2e4039] text-white px-5 py-2.5 rounded-full text-sm font-semibold transition">
+          Hubungi Reservasi
+        </a>
+        <button id="mobileMenuBtn" type="button" class="lg:hidden p-2 rounded-lg border border-[#F9F5F0]/25 text-[#F9F5F0]" aria-label="Buka Menu">
+          ☰
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden lg:hidden mt-4 pt-4 border-t border-[#F9F5F0]/15 flex flex-col gap-3 text-sm font-medium">
+    <a href="index.html" class="hover:text-[#F2994A] transition">Beranda</a>
+    <a href="produk.html" class="hover:text-[#F2994A] transition">Daftar Menu</a>
+    <a href="galery.html" class="text-[#F2994A] font-bold">Galeri &amp; Suasana</a>
+    <a href="promo.html" class="hover:text-[#F2994A] transition">Promo &amp; Cerita Rasa</a>
+    <a href="tentang.html" class="hover:text-[#F2994A] transition">Tentang Kami</a>
+  </div>
+  </nav>
+
+  <!-- HEADER HALAMAN TANPA HERO -->
+  <header class="px-6 md:px-16 pt-12 pb-8 border-b border-[#F9F5F0]/10">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row md:items-end justify-between gap-4">
+      <div>
+        <span class="inline-flex items-center gap-1.5 bg-[#D97736]/20 text-[#F2994A] text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-3">
+          ✦ Galeri &amp; Suasana
+        </span>
+        <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight text-[#F9F5F0]">
+          Ruang &amp; Suasana Sagama Rasa
+        </h1>
+      </div>
+      <p class="text-sm md:text-base text-[#F9F5F0]/75 max-w-md">
+        Lihat pilihan area, kapasitas duduk, dan suasana tiap sudut ruang sebelum berkunjung atau reservasi.
+      </p>
+    </div>
+  </header>
+
+  <!-- GALERI & KAPASITAS RUANGAN -->
+  <section id="galeri-ruangan" class="px-6 md:px-16 py-14 scroll-mt-24">
+    <div class="max-w-7xl mx-auto">
+
+      <!-- HEADER & TOMBOL FILTER -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-5 mb-8">
+        <div>
+          <span class="inline-flex items-center gap-1.5 bg-[#D97736]/20 text-[#F2994A] text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-2">
+            ✦ Pilihan Area
+          </span>
+          <h2 class="text-2xl md:text-3xl font-extrabold text-[#F9F5F0]">Galeri &amp; Kapasitas</h2>
+        </div>
+
+        <div id="filterButtons" class="flex flex-wrap gap-2">
+          <button type="button" data-filter="all"
+            class="filter-btn bg-[#D97736] text-white px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition">
+            Semua Area
+          </button>
+          <button type="button" data-filter="indoor"
+            class="filter-btn bg-[#F9F5F0] text-[#5C3A21] hover:bg-[#EFE7DC] px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition">
+            Indoor AC
+          </button>
+          <button type="button" data-filter="outdoor"
+            class="filter-btn bg-[#F9F5F0] text-[#5C3A21] hover:bg-[#EFE7DC] px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition">
+            Outdoor Taman
+          </button>
+          <button type="button" data-filter="vip"
+            class="filter-btn bg-[#F9F5F0] text-[#5C3A21] hover:bg-[#EFE7DC] px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition">
+            VIP / Meeting Room
+          </button>
+          <button type="button" data-filter="kopi"
+            class="filter-btn bg-[#F9F5F0] text-[#5C3A21] hover:bg-[#EFE7DC] px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition">
+            Area Kopi
+          </button>
+        </div>
+      </div>
+
+      <!-- KAPASITAS SINGKAT (Bisa diklik untuk filter & meluncur ke galeri) -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-9">
+        <button type="button" data-jump="indoor"
+          class="jump-card text-left bg-[#F9F5F0] text-[#5C3A21] p-4 rounded-2xl shadow-md hover:-translate-y-0.5 transition">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-[#D97736]">Indoor AC</span>
+          <p class="text-lg font-extrabold mt-0.5">40 – 50 Orang</p>
+          <p class="text-xs text-[#5C3A21]/70 mt-0.5">Meja 2–8 orang • Full AC</p>
+        </button>
+
+        <button type="button" data-jump="outdoor"
+          class="jump-card text-left bg-[#F9F5F0] text-[#5C3A21] p-4 rounded-2xl shadow-md hover:-translate-y-0.5 transition">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-[#D97736]">Outdoor Taman</span>
+          <p class="text-lg font-extrabold mt-0.5">30 – 35 Orang</p>
+          <p class="text-xs text-[#5C3A21]/70 mt-0.5">Taman asri • Smoking area</p>
+        </button>
+
+        <button type="button" data-jump="vip"
+          class="jump-card text-left bg-[#F9F5F0] text-[#5C3A21] p-4 rounded-2xl shadow-md hover:-translate-y-0.5 transition">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-[#D97736]">VIP / Meeting</span>
+          <p class="text-lg font-extrabold mt-0.5">12 – 16 Orang</p>
+          <p class="text-xs text-[#5C3A21]/70 mt-0.5">Ruang tertutup • Long table</p>
+        </button>
+
+        <button type="button" data-jump="kopi"
+          class="jump-card text-left bg-[#F9F5F0] text-[#5C3A21] p-4 rounded-2xl shadow-md hover:-translate-y-0.5 transition">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-[#D97736]">Area Kopi</span>
+          <p class="text-lg font-extrabold mt-0.5">20 – 25 Orang</p>
+          <p class="text-xs text-[#5C3A21]/70 mt-0.5">Coffee bar &amp; teras • Wi-Fi</p>
+        </button>
+      </div>
+
+      <!-- GRID KARTU RUANGAN -->
+      <div id="galleryGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- INDOOR AC -->
+        <article
+          class="gallery-card bg-[#F9F5F0] text-[#5C3A21] rounded-2xl overflow-hidden shadow-md cursor-pointer hover:-translate-y-1 transition"
+          data-category="indoor"
+          data-title="Ruang Makan Utama (Indoor AC)"
+          data-area="Indoor AC • Kapasitas 40–50 Orang"
+          data-time="Nyaman untuk keluarga &amp; makan siang/malam"
+          data-desc="Ruang ber-AC dengan meja kayu hangat, tata letak lega, dan suasana nyaman untuk berkumpul."
+          data-img="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80">
+          <div class="p-3 pb-0 relative">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80"
+              alt="Ruang Makan Utama Indoor AC"
+              class="w-full h-56 object-cover rounded-xl">
+            <span class="absolute top-5 right-5 bg-[#3B5249] text-white text-[11px] font-bold uppercase px-2.5 py-1 rounded-md">
+              40–50 Orang
+            </span>
+          </div>
+          <div class="p-5">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-[#D97736]">Indoor AC</span>
+            <h3 class="text-xl font-extrabold mt-1 mb-1.5">Ruang Makan Utama</h3>
+            <p class="text-sm text-[#5C3A21]/75 line-clamp-2">
+              Meja kayu hangat dengan AC sejuk, pas untuk makan bersama keluarga atau teman.
+            </p>
+          </div>
+        </article>
+
+        <!-- OUTDOOR TAMAN -->
+        <article
+          class="gallery-card bg-[#F9F5F0] text-[#5C3A21] rounded-2xl overflow-hidden shadow-md cursor-pointer hover:-translate-y-1 transition"
+          data-category="outdoor"
+          data-title="Taman Terbuka (Outdoor Taman)"
+          data-area="Outdoor Taman • Kapasitas 30–35 Orang"
+          data-time="Pas untuk sore santai &amp; kumpul malam"
+          data-desc="Area terbuka hijau dengan pencahayaan hangat dan smoking area yang nyaman."
+          data-img="image/outdoor.jpg">
+          <div class="p-3 pb-0 relative">
+            <img src="image/outdoor.jpeg"
+              alt="Taman Terbuka Outdoor"
+              class="w-full h-56 object-cover rounded-xl">
+            <span class="absolute top-5 right-5 bg-[#D97736] text-white text-[11px] font-bold uppercase px-2.5 py-1 rounded-md">
+              30–35 Orang
+            </span>
+          </div>
+          <div class="p-5">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-[#D97736]">Outdoor Taman</span>
+            <h3 class="text-xl font-extrabold mt-1 mb-1.5">Taman Terbuka</h3>
+            <p class="text-sm text-[#5C3A21]/75 line-clamp-2">
+              Nuansa hijau terbuka yang santai untuk ngobrol sore hingga malam hari.
+            </p>
+          </div>
+        </article>
+
+        <!-- VIP / MEETING ROOM -->
+        <article
+          class="gallery-card bg-[#F9F5F0] text-[#5C3A21] rounded-2xl overflow-hidden shadow-md cursor-pointer hover:-translate-y-1 transition"
+          data-category="vip"
+          data-title="Ruang VIP & Meeting Room"
+          data-area="VIP / Meeting Room • Kapasitas 12–16 Orang"
+          data-time="Cocok untuk rapat kecil, arisan &amp; acara privat"
+          data-desc="Ruang tertutup dengan meja panjang, AC pribadi, dan suasana tenang untuk acara khusus."
+          data-img="image/meetroom.jpg">
+          <div class="p-3 pb-0 relative">
+            <img src="image/meetroom.jpeg"
+              alt="Ruang VIP dan Meeting Room"
+              class="w-full h-56 object-cover rounded-xl">
+            <span class="absolute top-5 right-5 bg-[#5C3A21] text-white text-[11px] font-bold uppercase px-2.5 py-1 rounded-md">
+              12–16 Orang
+            </span>
+          </div>
+          <div class="p-5">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-[#D97736]">VIP / Meeting Room</span>
+            <h3 class="text-xl font-extrabold mt-1 mb-1.5">Ruang Privat</h3>
+            <p class="text-sm text-[#5C3A21]/75 line-clamp-2">
+              Lebih tenang dan privat dengan meja panjang untuk diskusi atau jamuan keluarga.
+            </p>
+          </div>
+        </article>
+
+        <!-- AREA KOPI -->
+        <article
+          class="gallery-card bg-[#F9F5F0] text-[#5C3A21] rounded-2xl overflow-hidden shadow-md cursor-pointer hover:-translate-y-1 transition"
+          data-category="kopi"
+          data-title="Coffee Bar & Teras Santai"
+          data-area="Area Kopi • Kapasitas 20–25 Orang"
+          data-time="Nyaman untuk ngopi santai &amp; obrolan ringan"
+          data-desc="Sudut seduh kopi dengan aroma segar dan meja santai untuk menikmati kopi serta camilan."
+          data-img="image/areakopi.jpg">
+          <div class="p-3 pb-0 relative">
+            <img src="image/area.jpeg"
+              alt="Area Kopi Sagama Rasa"
+              class="w-full h-56 object-cover rounded-xl">
+            <span class="absolute top-5 right-5 bg-[#3B5249] text-white text-[11px] font-bold uppercase px-2.5 py-1 rounded-md">
+              20–25 Orang
+            </span>
+          </div>
+          <div class="p-5">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-[#D97736]">Area Kopi</span>
+            <h3 class="text-xl font-extrabold mt-1 mb-1.5">Coffee Bar &amp; Teras</h3>
+            <p class="text-sm text-[#5C3A21]/75 line-clamp-2">
+              Sudut santai dekat bar kopi untuk menikmati minuman hangat dan camilan.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVASI -->
+  <section id="reservasi" class="px-6 md:px-16 pb-20 scroll-mt-24">
+    <div class="max-w-7xl mx-auto bg-[#F9F5F0] text-[#5C3A21] rounded-3xl p-8 md:p-10 shadow-md flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-wider text-[#D97736]">Total Kapasitas ± 125 Orang</span>
+        <h2 class="text-2xl md:text-3xl font-extrabold mt-1 mb-1">Butuh Reservasi atau Atur Tempat Acara?</h2>
+        <p class="text-sm text-[#5C3A21]/75">
+          Hubungi kami via WhatsApp untuk menanyakan ketersediaan meja, ruang VIP, atau rombongan.
+        </p>
+      </div>
+      <a href="https://wa.me/6282125689589?text=Halo%20Sagama%20Rasa,%20saya%20ingin%20tanya%20ketersediaan%20ruangan "
+        target="_blank"
+        class="bg-[#D97736] hover:bg-[#c26528] text-white px-6 py-3 rounded-full text-sm font-bold transition shrink-0">
+        Chat WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#2c3f38] text-[#F9F5F0] border-t border-[#F9F5F0]/15 px-6 md:px-16 pt-14 pb-8">
+    <div class="max-w-7xl mx-auto">
+
+      <!-- ATAS: BRAND, NAVIGASI, & KONTAK -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-[#F9F5F0]/15">
+
+        <!-- 1. BRAND & DESKRIPSI -->
+        <div class="lg:col-span-5 space-y-4">
+          <a href="index.html" class="inline-flex items-center gap-3">
+            <img src="image/logo.jpeg" alt="Logo Sagama Rasa"
+              class="w-11 h-11 object-cover rounded-full border-2 border-[#F9F5F0]/80">
+            <div class="leading-tight">
+              <span class="block text-xl md:text-2xl font-bold text-[#F2994A]">
+                Sagama <span class="text-[#F9F5F0]">Rasa</span>
+              </span>
+              <span class="block text-[10px] tracking-widest uppercase text-[#C9D6D0]">
+                Authentic Taste
+              </span>
+            </div>
+          </a>
+          <p class="text-sm text-[#F9F5F0]/75 leading-relaxed max-w-sm">
+            Menemani setiap langkah dan cerita di meja makan dengan hidangan hangat, kopi pilihan, serta ruang nyaman untuk kebersamaan.
+          </p>
+        </div>
+
+        <!-- 2. JELAJAHI HALAMAN -->
+        <div class="lg:col-span-3 space-y-3">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-[#F2994A]">Jelajahi</h3>
+          <ul class="space-y-2.5 text-sm text-[#F9F5F0]/80">
+            <li><a href="index.html" class="hover:text-[#F2994A] transition">Beranda</a></li>
+            <li><a href="menu.html" class="hover:text-[#F2994A] transition">Daftar Menu</a></li>
+            <li><a href="galeri.html" class="hover:text-[#F2994A] transition">Galeri &amp; Suasana</a></li>
+            <li><a href="promo.html" class="hover:text-[#F2994A] transition">Promo &amp; Cerita Rasa</a></li>
+            <li><a href="tentang.html" class="hover:text-[#F2994A] transition">Tentang Kami</a></li>
+          </ul>
+        </div>
+
+        <!-- 3. JAM BUKA & RESERVASI -->
+        <div class="lg:col-span-4 space-y-3">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-[#F2994A]">Jam Buka &amp; Reservasi</h3>
+          <div class="text-sm text-[#F9F5F0]/80 space-y-2">
+            <p>Setiap Hari: <span class="font-semibold text-[#F9F5F0]">09.00 – 22.00 WIB</span></p>
+            <p>Kapasitas Total: <span class="font-semibold text-[#F9F5F0]">± 125 Orang</span></p>
+          </div>
+          <div class="pt-2">
+            <a href="https://wa.me/6282125689589?text=Halo%20Sagama%20Rasa,%20saya%20ingin%20bertanya%20informasi%20dan%20reservasi"
+              target="_blank"
+              class="inline-flex items-center gap-2 bg-[#D97736] hover:bg-[#c26528] text-white px-5 py-2.5 rounded-full text-sm font-semibold transition">
+              Chat WhatsApp
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- BAWAH: COPYRIGHT -->
+      <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-[#F9F5F0]/65">
+        <p>&copy; 2026 <span class="font-semibold text-[#F9F5F0]">Sagama Rasa</span>. Hak cipta dilindungi.</p>
+        <p>Ruang Hangat untuk Setiap Cerita di Meja Makan</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- MODAL LIGHTBOX -->
+  <div id="lightboxModal" class="fixed inset-0 z-50 hidden bg-black/75 items-center justify-center p-4">
+    <div class="bg-[#F9F5F0] text-[#5C3A21] max-w-2xl w-full rounded-3xl overflow-hidden shadow-2xl">
+      <div class="relative h-72 sm:h-80">
+        <img id="modalImg" src="" alt="" class="w-full h-full object-cover">
+        <button id="closeModalBtn" type="button"
+          class="absolute top-4 right-4 bg-[#5C3A21]/85 text-white w-9 h-9 rounded-full font-bold hover:bg-[#D97736] transition">
+          ✕
+        </button>
+      </div>
+      <div class="p-6 md:p-8">
+        <p id="modalArea" class="text-xs font-bold uppercase tracking-wider text-[#D97736] mb-1"></p>
+        <h3 id="modalTitle" class="text-2xl font-extrabold mb-2"></h3>
+        <p id="modalTime" class="text-xs font-semibold text-[#3B5249] mb-3"></p>
+        <p id="modalDesc" class="text-sm text-[#5C3A21]/85 leading-relaxed"></p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Mobile menu toggle
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+          mobileMenu.classList.toggle('hidden');
+        });
+      }
+
+      // Filter kategori + scroll ke galeri
+      const filterButtons = document.querySelectorAll('.filter-btn');
+      const galleryCards = document.querySelectorAll('.gallery-card');
+      const gallerySection = document.getElementById('galeri-ruangan');
+
+      function applyFilter(category, shouldScroll = false) {
+        filterButtons.forEach((btn) => {
+          const isActive = btn.dataset.filter === category;
+          btn.classList.toggle('bg-[#D97736]', isActive);
+          btn.classList.toggle('text-white', isActive);
+          btn.classList.toggle('bg-[#F9F5F0]', !isActive);
+          btn.classList.toggle('text-[#5C3A21]', !isActive);
+        });
+
+        galleryCards.forEach((card) => {
+          const match = category === 'all' || card.dataset.category === category;
+          card.classList.toggle('hidden', !match);
+        });
+
+        if (shouldScroll && gallerySection) {
+          gallerySection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      }
+
+      filterButtons.forEach((btn) => {
+        btn.addEventListener('click', () => applyFilter(btn.dataset.filter, true));
+      });
+
+      // Klik kartu kapasitas langsung memfilter dan meluncur ke galeri
+      document.querySelectorAll('.jump-card').forEach((card) => {
+        card.addEventListener('click', () => applyFilter(card.dataset.jump, true));
+      });
+
+      // Lightbox modal
+      const modal = document.getElementById('lightboxModal');
+      const closeModalBtn = document.getElementById('closeModalBtn');
+
+      galleryCards.forEach((card) => {
+        card.addEventListener('click', () => {
+          document.getElementById('modalImg').src = card.dataset.img;
+          document.getElementById('modalArea').textContent = card.dataset.area;
+          document.getElementById('modalTitle').textContent = card.dataset.title;
+          document.getElementById('modalTime').textContent = card.dataset.time;
+          document.getElementById('modalDesc').textContent = card.dataset.desc;
+          modal.classList.remove('hidden');
+          modal.classList.add('flex');
+        });
+      });
+
+      function closeModal() {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+
+      if (closeModalBtn && modal) {
+        closeModalBtn.addEventListener('click', closeModal);
+        modal.addEventListener('click', (e) => {
+          if (e.target === modal) closeModal();
+        });
+      }
+    });
+  </script>
+</body>
+
+</html>

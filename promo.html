@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Promo &amp; Cerita Rasa — Sagama Rasa</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-[#3B5249] text-[#F9F5F0] font-['DM_Sans'] antialiased">
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="sticky top-0 z-50 bg-[#3B5249]/95 backdrop-blur-md border-b border-[#F9F5F0]/15 px-6 md:px-16 py-4 shadow-sm">
+    <div class="max-w-7xl mx-auto flex justify-between items-center mb-4">
+      
+      <!-- LOGO & BRAND -->
+      <a href="#home" class="flex items-center gap-3.5 group">
+        <img 
+          src="image/logo.jpeg" 
+          alt="Logo Sagama Rasa" 
+          class="w-11 h-11 object-cover rounded-full border-2 border-[#F9F5F0]/80 shadow-sm group-hover:scale-105 transition-transform"
+        >
+        <div class="leading-tight">
+          <h1 class="text-xl md:text-2xl font-bold tracking-tight text-[#F2994A]">
+            Sagama <span class="text-[#F9F5F0]">RASA</span>
+          </h1>
+          <p class="text-[10px] tracking-widest uppercase text-[#C9D6D0] hidden sm:block">
+            Authentic Taste
+          </p>
+        </div>
+      </a>
+    
+     <!-- MENU 5 HALAMAN -->
+      <div class="hidden lg:flex items-center gap-7 text-sm font-medium">
+        <a href="index.html" class="text-[#eee5d9] font-bold border-b-2 border-[#D97736] pb-1">Beranda</a>
+        <a href="produk.html" class="hover:text-[#D97736] transition">Daftar Menu</a>
+        <a href="galery.html" class="hover:text-[#D97736] transition">Galeri & Suasana</a>
+        <a href="promo.html" class="hover:text-[#D97736] transition">Promo & Cerita Rasa</a>
+        <a href="tentang.html" class="hover:text-[#D97736] transition">Tentang Kami</a>
+      </div>
+
+      <!-- TOMBOL CEPAT RESERVASI -->
+      <div class="flex items-center gap-3">
+        <a href="https://wa.me/6282125689589?text=Halo%20Sagama%20Rasa,%20saya%20ingin%20bertanya%20informasi%20dan%20reservasi"
+              target="_blank"
+          class="bg-[#D97736] hover:bg-[#2e4039] text-white px-5 py-2.5 rounded-full text-sm font-semibold transition">
+          Hubungi Reservasi
+        </a>
+        <button id="mobileMenuBtn" type="button" class="lg:hidden p-2 rounded-lg border border-[#F9F5F0]/25 text-[#F9F5F0]" aria-label="Buka Menu">
+          ☰
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden lg:hidden mt-4 pt-4 border-t border-[#F9F5F0]/15 flex flex-col gap-3 text-sm font-medium">
+    <a href="index.html" class="hover:text-[#F2994A] transition">Beranda</a>
+    <a href="produk.html" class="hover:text-[#F2994A] transition">Daftar Menu</a>
+    <a href="galery.html" class="hover:text-[#F2994A] transition">Galeri &amp; Suasana</a>
+    <a href="promo.html" class="text-[#F2994A] font-bold">Promo &amp; Cerita Rasa</a>
+    <a href="tentang.html" class="hover:text-[#F2994A] transition">Tentang Kami</a>
+  </div>
+  </nav>
+
+  <!-- HEADER HALAMAN TANPA HERO BESAR -->
+  <header class="px-6 md:px-16 pt-12 pb-8 border-b border-[#F9F5F0]/10">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row md:items-end justify-between gap-4">
+      <div>
+        <span class="inline-flex items-center gap-1.5 bg-[#D97736]/20 text-[#F2994A] text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-3">
+          ✦ Promo &amp; Cerita Rasa
+        </span>
+        <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight text-[#F9F5F0]">
+          Kabar Hangat &amp; Kisah di Balik Meja
+        </h1>
+      </div>
+      <p class="text-sm md:text-base text-[#F9F5F0]/75 max-w-md">
+        Temukan paket spesial yang sedang berjalan, baca cerita racikan dapur kami, dan intip kesan tamu yang sudah mampir.
+      </p>
+    </div>
+  </header>
+
+  <!-- BAGIAN 1: PROMO BERBENTUK KUPON / BANNER HORIZONTAL -->
+  <section id="promo-spesial" class="px-6 md:px-16 py-14 scroll-mt-24">
+    <div class="max-w-7xl mx-auto">
+
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-5 mb-8">
+        <div>
+          <span class="inline-flex items-center gap-1.5 bg-[#D97736]/20 text-[#F2994A] text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-2">
+            ✦ Penawaran Spesial
+          </span>
+          <h2 class="text-2xl md:text-3xl font-extrabold text-[#F9F5F0]">Promo Pilihan Sagama</h2>
+        </div>
+
+        <!-- PILL FILTER -->
+        <div id="promoFilterButtons" class="flex flex-wrap gap-2">
+          <button type="button" data-filter="all"
+            class="promo-btn bg-[#D97736] text-white px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition">
+            Semua
+          </button>
+          <button type="button" data-filter="paket"
+            class="promo-btn bg-[#F9F5F0] text-[#5C3A21] hover:bg-[#EFE7DC] px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition">
+            Paket Makan
+          </button>
+          <button type="button" data-filter="kopi"
+            class="promo-btn bg-[#F9F5F0] text-[#5C3A21] hover:bg-[#EFE7DC] px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition">
+            Waktu Ngopi
+          </button>
+          <button type="button" data-filter="rombongan"
+            class="promo-btn bg-[#F9F5F0] text-[#5C3A21] hover:bg-[#EFE7DC] px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition">
+            Rombongan
+          </button>
+        </div>
+      </div>
+
+      <!-- DAFTAR PROMO HORIZONTAL (Beda dari grid galeri) -->
+      <div class="space-y-4">
+
+        <!-- PROMO 1 -->
+        <div data-category="paket"
+          class="promo-item bg-[#F9F5F0] text-[#5C3A21] rounded-2xl p-5 md:p-6 shadow-md border-l-8 border-[#D97736] flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div class="space-y-1.5 max-w-2xl">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="bg-[#D97736]/15 text-[#D97736] text-[11px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full">
+                Paket Makan
+              </span>
+              <span class="text-xs font-semibold text-[#3B5249]">Berlaku Setiap Hari • Dine-In &amp; Takeaway</span>
+            </div>
+            <h3 class="text-xl md:text-2xl font-extrabold">Paket Nasi Langkah Berempat</h3>
+            <p class="text-sm text-[#5C3A21]/75">
+              4 porsi Nasi Langkah Sagama dengan lauk pilihan, sambal ulek segar, dan 4 es teh melati.
+            </p>
+          </div>
+          <div class="flex sm:flex-row items-start sm:items-center justify-between lg:justify-end gap-5 shrink-0 pt-3 lg:pt-0 border-t lg:border-t-0 border-[#5C3A21]/10">
+            <div class="lg:text-right">
+              <span class="block text-xs line-through text-[#5C3A21]/55">Rp 230.000</span>
+              <span class="text-xl font-extrabold text-[#3B5249]">Rp 210.000</span>
+            </div>
+            <a href="https://wa.me/6282125689589?text=Halo%20Sagama%20Rasa,%20saya%20mau%20klaim%20Paket%20Nasi%20Langkah%20Berempat"
+              target="_blank"
+              class="bg-[#3B5249] hover:bg-[#2c3f38] text-white px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition">
+              Ambil Promo
+            </a>
+          </div>
+        </div>
+
+        <!-- PROMO 2 -->
+        <div data-category="kopi"
+          class="promo-item bg-[#F9F5F0] text-[#5C3A21] rounded-2xl p-5 md:p-6 shadow-md border-l-8 border-[#3B5249] flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div class="space-y-1.5 max-w-2xl">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="bg-[#3B5249]/15 text-[#3B5249] text-[11px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full">
+                Waktu Ngopi
+              </span>
+              <span class="text-xs font-semibold text-[#D97736]">Pukul 15.00 – 18.00 WIB</span>
+            </div>
+            <h3 class="text-xl md:text-2xl font-extrabold">Teman Senja: Kopi + Pisang Karamel</h3>
+            <p class="text-sm text-[#5C3A21]/75">
+              Beli 2 Kopi Susu Gula Aren, gratis 1 porsi Pisang Karamel Wijen hangat.
+            </p>
+          </div>
+          <div class="flex sm:flex-row items-start sm:items-center justify-between lg:justify-end gap-5 shrink-0 pt-3 lg:pt-0 border-t lg:border-t-0 border-[#5C3A21]/10">
+            <div class="lg:text-right">
+              <span class="block text-xs line-through text-[#5C3A21]/55">Rp 66.000</span>
+              <span class="text-xl font-extrabold text-[#3B5249]">Rp 55.000</span>
+            </div>
+            <a href="https://wa.me/6282125689589?text=Halo%20Sagama%20Rasa,%20saya%20mau%20klaim%20promo%20Teman%20Senja"
+              target="_blank"
+              class="bg-[#D97736] hover:bg-[#c26528] text-white px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition">
+              Ambil Promo
+            </a>
+          </div>
+        </div>
+
+        <!-- PROMO 3 -->
+        <div data-category="rombongan"
+          class="promo-item bg-[#F9F5F0] text-[#5C3A21] rounded-2xl p-5 md:p-6 shadow-md border-l-8 border-[#5C3A21] flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div class="space-y-1.5 max-w-2xl">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="bg-[#5C3A21]/15 text-[#5C3A21] text-[11px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full">
+                Rombongan
+              </span>
+              <span class="text-xs font-semibold text-[#3B5249]">Minimal 12 Orang • Reservasi H-1</span>
+            </div>
+            <h3 class="text-xl md:text-2xl font-extrabold">Gratis Ruang VIP untuk Kumpul &amp; Rapat</h3>
+            <p class="text-sm text-[#5C3A21]/75">
+              Bebas biaya penggunaan Ruang VIP selama 2 jam beserta fasilitas layar presentasi untuk rombongan min. 12 pax.
+            </p>
+          </div>
+          <div class="flex sm:flex-row items-start sm:items-center justify-between lg:justify-end gap-5 shrink-0 pt-3 lg:pt-0 border-t lg:border-t-0 border-[#5C3A21]/10">
+            <div class="lg:text-right">
+              <span class="block text-xs text-[#5C3A21]/60">Min. 12 Orang</span>
+              <span class="text-xl font-extrabold text-[#D97736]">Free VIP 2 Jam</span>
+            </div>
+            <a href="https://wa.me/6282125689589?text=Halo%20Sagama%20Rasa,%20saya%20mau%20reservasi%20promo%20Ruang%20VIP"
+              target="_blank"
+              class="bg-[#3B5249] hover:bg-[#2c3f38] text-white px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition">
+              Booking VIP
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- BAGIAN 2: CERITA RASA (EDITORIAL BERURUTAN, BUKAN GRID FOTO SERAGAM) -->
+  <section id="cerita-rasa" class="px-6 md:px-16 py-14 border-t border-[#F9F5F0]/15 scroll-mt-24">
+    <div class="max-w-7xl mx-auto">
+
+      <div class="mb-10">
+        <span class="inline-flex items-center gap-1.5 bg-[#D97736]/20 text-[#F2994A] text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-2">
+          ✦ Cerita Rasa
+        </span>
+        <h2 class="text-2xl md:text-3xl font-extrabold text-[#F9F5F0]">Catatan Dapur &amp; Makna Sajian</h2>
+      </div>
+
+      <div class="space-y-6">
+
+        <!-- CERITA 01 (Featured Split) -->
+        <article
+          class="story-card bg-[#F9F5F0] text-[#5C3A21] rounded-3xl overflow-hidden shadow-md grid grid-cols-1 md:grid-cols-12 cursor-pointer hover:shadow-xl transition"
+          data-tag="01 • Filosofi Hidangan"
+          data-date="Kisah Utama Dapur Sagama"
+          data-title="Nasi Langkah Sagama: Bekal Hangat untuk Setiap Perjalanan"
+          data-img="image/nasi_langkah.jpeg"
+          data-content="Nama 'Sagama Rasa' berangkat dari keyakinan bahwa setiap langkah manusia selalu punya cerita—dan meja makan adalah tempat terbaik untuk berhenti sejenak dan berbagi kisah itu. Nasi Langkah Sagama diracik dengan beras pulen pilihan yang dimasak bersama rempah daun salam, serai, dan santan tipis sehingga harum tanpa terasa berat. Disajikan bersama lauk berbumbu meresap dan sambal ulek segar setiap pagi, menu ini menjadi simbol kehangatan rumah yang ingin selalu kami hadirkan di setiap suapan.">
+          <div class="md:col-span-5 h-60 md:h-auto">
+            <img src="image/nasi_langkah.jpeg" alt="Produk Coffee"
+              class="w-full h-full object-cover">
+          </div>
+          <div class="md:col-span-7 p-6 md:p-9 flex flex-col justify-between">
+            <div>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-[#D97736]">01 • Filosofi Hidangan</span>
+              <h3 class="text-2xl font-extrabold mt-1.5 mb-2.5">
+                Nasi Langkah Sagama: Bekal Hangat untuk Setiap Perjalanan
+              </h3>
+              <blockquote class="border-l-4 border-[#3B5249] pl-4 italic text-sm text-[#5C3A21]/80 mb-4">
+                "Setiap langkah punya cerita, dan meja makan adalah jeda hangat untuk merayakannya."
+              </blockquote>
+            </div>
+            <span class="text-sm font-bold text-[#3B5249]">Baca cerita lengkap →</span>
+          </div>
+        </article>
+
+        <!-- CERITA 02 & 03 (2 Kolom Asimetris / Ringkas) -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+
+          <article
+            class="story-card bg-[#F9F5F0] text-[#5C3A21] rounded-2xl p-6 shadow-md flex items-start gap-5 cursor-pointer hover:-translate-y-0.5 transition"
+            data-tag="02 • Racikan Kopi"
+            data-date="Dari Bar Kopi Sagama"
+            data-title="Gula Aren & Seduhan Segar di Area Kopi"
+            data-img="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80"
+            data-content="Kopi Susu Gula Aren di Sagama Rasa menggunakan biji kopi sangrai medium yang diseduh segar setiap pesanan tiba. Gula aren dimasak perlahan menjadi sirup karamel alami tanpa pemanis buatan, menghasilkan rasa manis lembut dengan aroma legit yang menyatu harmonis dengan susu segar.">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=500&q=80"
+              alt="Racikan Kopi Gula Aren"
+              class="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl object-cover shrink-0">
+            <div>
+              <span class="text-[11px] font-extrabold uppercase tracking-wider text-[#D97736]">02 • Racikan Kopi</span>
+              <h3 class="text-lg font-extrabold mt-0.5 mb-1.5">Gula Aren &amp; Seduhan Segar</h3>
+              <p class="text-sm text-[#5C3A21]/75 line-clamp-2 mb-2">
+                Sirup gula aren yang dimasak perlahan memberi karakter manis hangat tanpa menutupi aroma kopi.
+              </p>
+              <span class="text-xs font-bold text-[#3B5249]">Baca selengkapnya →</span>
+            </div>
+          </article>
+
+          <article
+            class="story-card bg-[#F9F5F0] text-[#5C3A21] rounded-2xl p-6 shadow-md flex items-start gap-5 cursor-pointer hover:-translate-y-0.5 transition"
+            data-tag="03 • Dapur & Kudapan"
+            data-date="Catatan Dapur Sagama"
+            data-title="Sambal Ulek Pagi & Pisang Karamel Wijen"
+            data-img="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1200&q=80"
+            data-content="Kami mengulek cabai, bawang, dan rempah pilihan setiap pagi agar kesegarannya tetap terasa saat disajikan. Sementara untuk teman sore hari, Pisang Karamel Wijen dibuat dari pisang kepok matang pohon dengan balutan karamel gula kelapa dan wijen sangrai yang renyah.">
+            <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=500&q=80"
+              alt="Rempah dan Kudapan Sagama"
+              class="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl object-cover shrink-0">
+            <div>
+              <span class="text-[11px] font-extrabold uppercase tracking-wider text-[#D97736]">03 • Dapur &amp; Kudapan</span>
+              <h3 class="text-lg font-extrabold mt-0.5 mb-1.5">Sambal Ulek Pagi &amp; Kudapan Sore</h3>
+              <p class="text-sm text-[#5C3A21]/75 line-clamp-2 mb-2">
+                Bumbu segar diulek harian dan kudapan karamel wijen yang pas buat teman ngobrol santai.
+              </p>
+              <span class="text-xs font-bold text-[#3B5249]">Baca selengkapnya →</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAGIAN 3: RATING & TESTIMONI CUSTOMER -->
+  <section id="testimoni" class="px-6 md:px-16 py-14 border-t border-[#F9F5F0]/15 scroll-mt-24">
+    <div class="max-w-7xl mx-auto">
+
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-9">
+        <div>
+          <span class="inline-flex items-center gap-1.5 bg-[#D97736]/20 text-[#F2994A] text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-2">
+            ✦ Rating &amp; Testimoni
+          </span>
+          <h2 class="text-2xl md:text-3xl font-extrabold text-[#F9F5F0]">Apa Kata Mereka yang Sudah Mampir</h2>
+        </div>
+
+        <div class="bg-[#F9F5F0] text-[#5C3A21] px-5 py-3.5 rounded-2xl shadow-md flex items-center gap-4 self-start md:self-auto">
+          <div>
+            <p class="text-2xl font-extrabold leading-none text-[#3B5249]">4.9 <span class="text-sm font-semibold text-[#5C3A21]/60">/ 5.0</span></p>
+            <p class="text-xs text-[#5C3A21]/70 mt-1">Rata-rata penilaian tamu</p>
+          </div>
+          <div class="border-l border-[#5C3A21]/15 pl-4">
+            <p class="text-[#D97736] text-base tracking-tight">★★★★★</p>
+            <p class="text-[11px] font-semibold text-[#3B5249] mt-0.5">Rasa, Pelayanan &amp; Ruang</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+        <div class="bg-[#2c3f38] border border-[#F9F5F0]/15 rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-[#F2994A] text-sm">★★★★★</span>
+              <span class="text-[11px] text-[#C9D6D0]">Paket Berempat</span>
+            </div>
+            <p class="text-sm text-[#F9F5F0]/85 leading-relaxed mb-5">
+              "Nasi Langkahnya wangi banget dan porsinya bikin kenyang pas. Buat makan bareng keluarga jadi makin hangat."
+            </p>
+          </div>
+          <div class="pt-3 border-t border-[#F9F5F0]/10">
+            <p class="text-sm font-bold text-[#F9F5F0]">Sarah Nindya</p>
+            <p class="text-xs text-[#C9D6D0]">Makan Siang Keluarga</p>
+          </div>
+        </div>
+
+        <div class="bg-[#2c3f38] border border-[#F9F5F0]/15 rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-[#F2994A] text-sm">★★★★★</span>
+              <span class="text-[11px] text-[#C9D6D0]">Teman Senja</span>
+            </div>
+            <p class="text-sm text-[#F9F5F0]/85 leading-relaxed mb-5">
+              "Kopi gula arennya nggak kemanisan, pisang karamel wijennya juga renyah. Enak buat nongkrong sore."
+            </p>
+          </div>
+          <div class="pt-3 border-t border-[#F9F5F0]/10">
+            <p class="text-sm font-bold text-[#F9F5F0]">Anggie</p>
+            <p class="text-xs text-[#C9D6D0]">Ngopi &amp; Obrolan Sore</p>
+          </div>
+        </div>
+
+        <div class="bg-[#2c3f38] border border-[#F9F5F0]/15 rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-[#F2994A] text-sm">★★★★★</span>
+              <span class="text-[11px] text-[#C9D6D0]">Ruang VIP</span>
+            </div>
+            <p class="text-sm text-[#F9F5F0]/85 leading-relaxed mb-5">
+              "Pakai ruang VIP buat diskusi tim, suasananya tenang dan nyaman. Staff-nya juga sigap bantu dari awal."
+            </p>
+          </div>
+          <div class="pt-3 border-t border-[#F9F5F0]/10">
+            <p class="text-sm font-bold text-[#F9F5F0]">Fitriana</p>
+            <p class="text-xs text-[#C9D6D0]">Kumpul &amp; Diskusi</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROMO SEBELUM FOOTER -->
+<section class="px-6 md:px-16 pb-16">
+  <div class="max-w-7xl mx-auto bg-[#F9F5F0] rounded-[2rem] p-6 sm:p-8 md:p-10 border border-[#5C3A21]/15 shadow-lg relative overflow-hidden">
+
+    <!-- AKSEN DEKORASI HALUS -->
+    <div class="pointer-events-none absolute -right-12 -top-12 w-44 h-44 rounded-full bg-[#D97736]/10"></div>
+
+    <div class="flex flex-col lg:flex-row items-center justify-between gap-6 relative z-10">
+
+      <!-- KIRI: TEKS INFO & PROMO -->
+      <div class="text-center lg:text-left max-w-2xl">
+        <span class="inline-flex items-center gap-1.5 bg-[#D97736]/15 text-[#D97736] text-[11px] font-bold uppercase tracking-widest px-3 py-1 rounded-full mb-3">
+          ✦ Sajian Hangat &amp; Segar Setiap Hari
+        </span>
+        <h3 class="text-2xl sm:text-3xl font-extrabold text-[#5C3A21] leading-snug">
+          Nikmati Paket Promo <span class="text-[#D97736]">Kopi &amp; Kudapan</span> Sagama Rasa
+        </h3>
+        <p class="text-xs sm:text-sm text-[#5C3A21]/75 mt-2 leading-relaxed">
+          Pesan kombinasi hidangan Nusantara favorit dan minuman racikan khas kami dengan potongan harga spesial hari ini.
+        </p>
+      </div>
+
+      <!-- KANAN: KOTAK KODE PROMO -->
+      <div class="flex flex-col sm:flex-row items-center gap-4 bg-white px-5 py-4 rounded-2xl border border-[#5C3A21]/15 shadow-sm w-full sm:w-auto justify-between">
+        <div class="text-center sm:text-left">
+          <span class="text-[10px] font-semibold uppercase tracking-wider text-[#5C3A21]/60 block">Gunakan Kode</span>
+          <span id="promoCodeText" class="text-base sm:text-lg font-extrabold text-[#3B5249] tracking-widest">SAGAMA20</span>
+        </div>
+        <button
+          id="copyPromoBtn"
+          type="button"
+          onclick="copyPromoCode('SAGAMA20', this)"
+          class="bg-[#3B5249] hover:bg-[#D97736] text-[#F9F5F0] text-xs font-semibold px-4 py-2.5 rounded-xl transition-colors whitespace-nowrap shadow-sm cursor-pointer">
+          Salin Kode
+        </button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#2c3f38] text-[#F9F5F0] border-t border-[#F9F5F0]/15 px-6 md:px-16 pt-14 pb-8">
+    <div class="max-w-7xl mx-auto">
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-[#F9F5F0]/15">
+
+        <div class="lg:col-span-5 space-y-4">
+          <a href="index.html" class="inline-flex items-center gap-3">
+            <img src="image/logo.jpeg" alt="Logo Sagama Rasa"
+              class="w-11 h-11 object-cover rounded-full border-2 border-[#F9F5F0]/80">
+            <div class="leading-tight">
+              <span class="block text-xl md:text-2xl font-bold text-[#F2994A]">
+                Sagama <span class="text-[#F9F5F0]">Rasa</span>
+              </span>
+              <span class="block text-[10px] tracking-widest uppercase text-[#C9D6D0]">
+                Authentic Taste
+              </span>
+            </div>
+          </a>
+          <p class="text-sm text-[#F9F5F0]/75 leading-relaxed max-w-sm">
+            Menemani setiap langkah dan cerita di meja makan dengan hidangan hangat, kopi pilihan, serta ruang nyaman untuk kebersamaan.
+          </p>
+        </div>
+
+        <div class="lg:col-span-3 space-y-3">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-[#F2994A]">Jelajahi</h3>
+          <ul class="space-y-2.5 text-sm text-[#F9F5F0]/80">
+            <li><a href="index.html" class="hover:text-[#F2994A] transition">Beranda</a></li>
+            <li><a href="menu.html" class="hover:text-[#F2994A] transition">Daftar Menu</a></li>
+            <li><a href="galeri.html" class="hover:text-[#F2994A] transition">Galeri &amp; Suasana</a></li>
+            <li><a href="promo.html" class="hover:text-[#F2994A] transition">Promo &amp; Cerita Rasa</a></li>
+            <li><a href="tentang.html" class="hover:text-[#F2994A] transition">Tentang Kami</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-4 space-y-3">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-[#F2994A]">Jam Buka &amp; Reservasi</h3>
+          <div class="text-sm text-[#F9F5F0]/80 space-y-2">
+            <p>Setiap Hari: <span class="font-semibold text-[#F9F5F0]">09.00 – 22.00 WIB</span></p>
+            <p>Kapasitas Total: <span class="font-semibold text-[#F9F5F0]">± 125 Orang</span></p>
+          </div>
+          <div class="pt-2">
+            <a href="https://wa.me/6282125689589?text=Halo%20Sagama%20Rasa,%20saya%20ingin%20bertanya%20informasi%20dan%20reservasi"
+              target="_blank"
+              class="inline-flex items-center gap-2 bg-[#D97736] hover:bg-[#c26528] text-white px-5 py-2.5 rounded-full text-sm font-semibold transition">
+              Chat WhatsApp
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-[#F9F5F0]/65">
+        <p>&copy; 2026 <span class="font-semibold text-[#F9F5F0]">Sagama Rasa</span>. Hak cipta dilindungi.</p>
+        <p>Ruang Hangat untuk Setiap Cerita di Meja Makan</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- MODAL BACA CERITA RASA -->
+  <div id="storyModal" class="fixed inset-0 z-50 hidden bg-black/75 items-center justify-center p-4">
+    <div class="bg-[#F9F5F0] text-[#5C3A21] max-w-2xl w-full rounded-3xl overflow-hidden shadow-2xl max-h-[90vh] flex flex-col">
+      <div class="relative h-64 sm:h-72 shrink-0">
+        <img id="storyModalImg" src="" alt="" class="w-full h-full object-cover">
+        <button id="closeStoryModalBtn" type="button"
+          class="absolute top-4 right-4 bg-[#5C3A21]/85 text-white w-9 h-9 rounded-full font-bold hover:bg-[#D97736] transition">
+          ✕
+        </button>
+      </div>
+      <div class="p-6 md:p-8 overflow-y-auto">
+        <p id="storyModalTag" class="text-xs font-bold uppercase tracking-wider text-[#D97736] mb-1"></p>
+        <h3 id="storyModalTitle" class="text-2xl font-extrabold mb-2"></h3>
+        <p id="storyModalDate" class="text-xs font-semibold text-[#3B5249] mb-4"></p>
+        <p id="storyModalContent" class="text-sm md:text-base text-[#5C3A21]/85 leading-relaxed"></p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+          mobileMenu.classList.toggle('hidden');
+        });
+      }
+
+      const promoButtons = document.querySelectorAll('.promo-btn');
+      const promoItems = document.querySelectorAll('.promo-item');
+
+      promoButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const category = btn.dataset.filter;
+
+          promoButtons.forEach((b) => {
+            const isActive = b.dataset.filter === category;
+            b.classList.toggle('bg-[#D97736]', isActive);
+            b.classList.toggle('text-white', isActive);
+            b.classList.toggle('bg-[#F9F5F0]', !isActive);
+            b.classList.toggle('text-[#5C3A21]', !isActive);
+          });
+
+          promoItems.forEach((item) => {
+            const match = category === 'all' || item.dataset.category === category;
+            item.classList.toggle('hidden', !match);
+          });
+        });
+      });
+
+      const storyCards = document.querySelectorAll('.story-card');
+      const storyModal = document.getElementById('storyModal');
+      const closeStoryModalBtn = document.getElementById('closeStoryModalBtn');
+
+      storyCards.forEach((card) => {
+        card.addEventListener('click', () => {
+          document.getElementById('storyModalImg').src = card.dataset.img;
+          document.getElementById('storyModalTag').textContent = card.dataset.tag;
+          document.getElementById('storyModalTitle').textContent = card.dataset.title;
+          document.getElementById('storyModalDate').textContent = card.dataset.date;
+          document.getElementById('storyModalContent').textContent = card.dataset.content;
+          storyModal.classList.remove('hidden');
+          storyModal.classList.add('flex');
+        });
+      });
+
+      function closeStoryModal() {
+        storyModal.classList.add('hidden');
+        storyModal.classList.remove('flex');
+      }
+
+      if (closeStoryModalBtn && storyModal) {
+        closeStoryModalBtn.addEventListener('click', closeStoryModal);
+        storyModal.addEventListener('click', (e) => {
+          if (e.target === storyModal) closeStoryModal();
+        });
+      }
+    });
+  </script>
+</body>
+
+</html

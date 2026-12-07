@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SAGAMA RASA - Daftar Menu</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#3B5249] text-[#eee5d9] font-['DM_Sans'] antialiased">
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="sticky top-0 z-50 bg-[#3B5249]/95 backdrop-blur-md border-b border-[#F9F5F0]/15 px-6 md:px-16 py-4 shadow-sm">
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+      
+      <!-- LOGO & BRAND -->
+      <a href="index.html" class="flex items-center gap-3.5 group">
+        <img 
+          src="image/logo.jpeg" 
+          alt="Logo Sagama Rasa" 
+          class="w-11 h-11 object-cover rounded-full border-2 border-[#F9F5F0]/80 shadow-sm group-hover:scale-105 transition-transform"
+        >
+        <div class="leading-tight">
+          <h1 class="text-xl md:text-2xl font-bold tracking-tight text-[#F2994A]">
+            Sagama <span class="text-[#F9F5F0]">RASA</span>
+          </h1>
+          <p class="text-[10px] tracking-widest uppercase text-[#C9D6D0] hidden sm:block">
+            Authentic Taste
+          </p>
+        </div>
+      </a>
+
+      <!-- MENU 5 HALAMAN (DESKTOP) -->
+      <div class="hidden lg:flex items-center gap-7 text-sm font-medium">
+        <a href="index.html" class="hover:text-[#F2994A] transition">Beranda</a>
+        <a href="produk.html" class="text-[#eee5d9] font-bold border-b-2 border-[#D97736] pb-1 transition">Daftar Menu</a>
+        <a href="galery.html" class="hover:text-[#F2994A] transition">Galeri & Suasana</a>
+        <a href="promo.html" class="hover:text-[#F2994A] transition">Promo & Cerita Rasa</a>
+        <a href="tentang.html" class="hover:text-[#F2994A] transition">Tentang Kami</a>
+      </div>
+
+      <!-- TOMBOL CEPAT RESERVASI & HAMBURGER MOBILE -->
+      <div class="flex items-center gap-3">
+        <a href="https://wa.me/6282125689589?text=Halo%20Sagama%20Rasa,%20saya%20ingin%20bertanya%20informasi%20dan%20reservasi"
+              target="_blank"
+          class="bg-[#D97736] hover:bg-[#F2994A] text-white px-4 sm:px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition shadow-sm">
+          Hubungi Reservasi
+        </a>
+        <button id="mobileMenuBtn" onclick="toggleMobileMenu()" class="lg:hidden p-2 rounded-lg border border-[#F9F5F0]/25 text-[#F9F5F0] hover:bg-[#F9F5F0]/10 transition" aria-label="Buka Menu">
+          ☰
+        </button>
+      </div>
+    </div>
+
+    <!-- DROPDOWN MENU MOBILE -->
+    <div id="mobileMenu" class="hidden lg:hidden mt-4 pt-4 border-t border-[#F9F5F0]/15 flex-col gap-3 text-sm font-medium">
+      <a href="index.html" class="py-1.5 hover:text-[#F2994A] transition">Beranda</a>
+      <a href="menu.html" class="py-1.5 text-[#F2994A] font-bold">Daftar Menu</a>
+      <a href="galery.html" class="py-1.5 hover:text-[#F2994A] transition">Galeri & Suasana</a>
+      <a href="promo.html" class="py-1.5 hover:text-[#F2994A] transition">Promo & Cerita Rasa</a>
+      <a href="tentang.html" class="py-1.5 hover:text-[#F2994A] transition">Tentang Kami</a>
+    </div>
+  </nav>
+
+  <!-- ================= SECTION DAFTAR MENU ================= -->
+  <section id="menu-aesthetic" class="py-16 md:py-24 px-6 sm:px-12 md:px-20 bg-[#3B5249] relative overflow-hidden">
+    
+    <!-- Hiasan Background Blur Halus -->
+    <div class="absolute top-10 left-10 w-72 h-72 bg-[#F2994A]/10 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-10 right-10 w-80 h-80 bg-[#F9F5F0]/5 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-6xl mx-auto relative z-10">
+
+      <!-- 1. HIASAN TAMBAHAN BOX DI ATAS (PROMO BANNER) -->
+      <div class="mb-20 bg-[#F9F5F0] rounded-[2rem] p-6 sm:p-8 md:p-10 border-2 border-[#E5DEC9] shadow-2xl relative overflow-hidden">
+        <div class="flex flex-col md:flex-row items-center justify-between gap-6 relative z-10">
+          
+          <!-- Kiri: Teks Info & Promo -->
+          <div class="text-center md:text-left max-w-xl">
+            <span class="inline-block bg-[#D97736]/15 text-[#D97736] text-[11px] font-bold uppercase tracking-widest px-3 py-1 rounded-full mb-3">
+              🌿 Sajian Hangat & Segar Setiap Hari
+            </span>
+            <h3 class="text-2xl sm:text-3xl font-bold text-[#30251F] leading-snug">
+              Nikmati Paket Promo <span class="text-[#D97736]">Kopi & Kudapan</span> Sagama RASA
+            </h3>
+            <p class="text-xs sm:text-sm text-[#6B5E53] mt-2 leading-relaxed">
+              Pesan kombinasi hidangan Nusantara favorit dan minuman racikan khas kami dengan potongan harga spesial hari ini.
+            </p>
+          </div>
+
+          <!-- Kanan: Box Mini Highlight / Kode Promo -->
+          <div class="flex flex-col sm:flex-row items-center gap-4 bg-white p-4 rounded-2xl border border-[#E5DEC9] shadow-sm w-full md:w-auto justify-between">
+            <div class="text-center sm:text-left">
+              <span class="text-[10px] uppercase tracking-wider text-[#8C7A6B] block">Gunakan Kode</span>
+              <span class="text-base font-extrabold text-[#3B5249] tracking-widest">SAGAMA20</span>
+            </div>
+            <button 
+              onclick="navigator.clipboard.writeText('SAGAMA20'); alert('Kode promo SAGAMA20 berhasil disalin!')" 
+              class="bg-[#3B5249] hover:bg-[#D97736] text-[#F9F5F0] text-xs font-semibold px-4 py-2.5 rounded-xl transition-colors whitespace-nowrap shadow-sm cursor-pointer"
+            >
+              Salin Kode
+            </button>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- 2. JUDUL SECTION DENGAN ORNAMEN GARIS -->
+      <div class="text-center max-w-2xl mx-auto mb-10 relative">
+        <div class="inline-flex items-center gap-3 mb-4">
+          <span class="h-[1px] w-8 sm:w-12 bg-gradient-to-r from-transparent to-[#F2994A]"></span>
+          <span class="px-4 py-1 rounded-full bg-[#F2994A]/15 border border-[#F2994A]/30 text-[#F2994A] text-[11px] font-bold tracking-widest uppercase">
+            ✨ Special Collection
+          </span>
+          <span class="h-[1px] w-8 sm:w-12 bg-gradient-to-l from-transparent to-[#F2994A]"></span>
+        </div>
+
+        <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold text-[#F9F5F0] tracking-tight">
+          Pilihan <span class="text-[#F2994A] italic font-serif">Menu</span> Favorit
+        </h2>
+        <p class="text-xs sm:text-sm text-[#C9D6D0] mt-3 leading-relaxed max-w-lg mx-auto">
+          Setiap hidangan disiapkan dengan penuh ketelitian untuk memberikan pengalaman rasa autentik terbaik di Sagama RASA.
+        </p>
+      </div>
+
+      <!-- 3. WADAH TOMBOL FILTER (5 KATEGORI + SEMUA) -->
+      <div class="flex justify-center mb-14 px-2">
+        <div class="inline-flex flex-wrap justify-center gap-1.5 p-2 rounded-3xl sm:rounded-full bg-[#2A3B34]/80 backdrop-blur-md border border-[#F9F5F0]/15 shadow-inner">
+          <button onclick="filterAesthetic('semua', this)" class="btn-kat px-4 py-2.5 rounded-full text-xs font-semibold bg-[#F9F5F0] text-[#3B5249] shadow-md transition-all duration-300 cursor-pointer">
+            Semua Menu
+          </button>
+          <button onclick="filterAesthetic('main-course', this)" class="btn-kat px-4 py-2.5 rounded-full text-xs font-semibold text-[#E6ECE9] hover:text-[#F9F5F0] hover:bg-[#F9F5F0]/10 transition-all duration-300 cursor-pointer">
+            🍛 Main Course
+          </button>
+          <button onclick="filterAesthetic('appetizer', this)" class="btn-kat px-4 py-2.5 rounded-full text-xs font-semibold text-[#E6ECE9] hover:text-[#F9F5F0] hover:bg-[#F9F5F0]/10 transition-all duration-300 cursor-pointer">
+            🥟 Appetizer
+          </button>
+          <button onclick="filterAesthetic('dessert', this)" class="btn-kat px-4 py-2.5 rounded-full text-xs font-semibold text-[#E6ECE9] hover:text-[#F9F5F0] hover:bg-[#F9F5F0]/10 transition-all duration-300 cursor-pointer">
+            🍮 Dessert
+          </button>
+          <button onclick="filterAesthetic('coffee', this)" class="btn-kat px-4 py-2.5 rounded-full text-xs font-semibold text-[#E6ECE9] hover:text-[#F9F5F0] hover:bg-[#F9F5F0]/10 transition-all duration-300 cursor-pointer">
+            ☕ Minuman Coffee
+          </button>
+          <button onclick="filterAesthetic('non-coffee', this)" class="btn-kat px-4 py-2.5 rounded-full text-xs font-semibold text-[#E6ECE9] hover:text-[#F9F5F0] hover:bg-[#F9F5F0]/10 transition-all duration-300 cursor-pointer">
+            🍵 Non-Coffee
+          </button>
+        </div>
+      </div>
+
+      <!-- 4. GRID BOX KARTU MENU (15 ITEM) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="container-box-menu">
+        
+        <!-- ==================== 1. MAIN COURSE ==================== -->
+        <!-- ITEM 1 -->
+        <div data-kat="main-course" class="box-menu bg-[#F9F5F0] rounded-[2rem] p-6 border-2 border-[#E5DEC9] shadow-xl hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between relative group">
+          <span class="absolute -top-3 right-6 bg-[#D97736] text-white text-[10px] font-bold px-3 py-1 rounded-full shadow-md uppercase tracking-wider z-10">
+            Best Seller
+          </span>
+          <div>
+            <div class="relative h-48 rounded-2xl overflow-hidden bg-[#EFEAE1] mb-5 shadow-inner">
+              <img src="image/nasi_langkah.jpeg" alt="Nasi Langkah Sagama" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+            </div>
+            <div class="space-y-2">
+              <span class="text-[11px] font-bold tracking-widest uppercase text-[#3B5249] bg-[#3B5249]/10 px-2.5 py-1 rounded-md">Main Course</span>
+              <h3 class="text-xl font-bold text-[#30251F] group-hover:text-[#D97736] transition-colors">Nasi Langkah Sagama</h3>
+              <p class="text-xs text-[#6B5E53] leading-relaxed">Nasi liwet rempah hangat dengan empal gepuk empuk, sambal bawang bakar, tumis daun pepaya muda, dan kremesan gurih.</p>
+            </div>
+          </div>
+          <div class="mt-8 pt-4 border-t border-[#E5DEC9]/80 flex items-center justify-between">
+            <div>
+              <span class="text-[10px] uppercase text-[#8C7A6B] block">Harga</span>
+              <span class="text-lg font-bold text-[#D97736]">Rp 38.000</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ITEM 2 -->
+        <div data-kat="main-course" class="box-menu bg-[#F9F5F0] rounded-[2rem] p-6 border-2 border-[#E5DEC9] shadow-xl hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between relative group">
+          <div>
+            <div class="relative h-48 rounded-2xl overflow-hidden bg-[#EFEAE1] mb-5 shadow-inner">
+              <img src="image/iga_bakar.jfif" alt="Iga Bakar Jejak Rempah" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+            </div>
+            <div class="space-y-2">
+              <span class="text-[11px] font-bold tracking-widest uppercase text-[#3B5249] bg-[#3B5249]/10 px-2.5 py-1 rounded-md">Main Course</span>
+              <h3 class="text-xl font-bold text-[#30251F] group-hover:text-[#D97736] transition-colors">Iga Bakar Jejak Rempah</h3>
+              <p class="text-xs text-[#6B5E53] leading-relaxed">Iga sapi panggang bumbu rempah Nusantara dengan sambal kecombrang segar, kuah kaldu bening, dan nasi hangat.</p>
+            </div>
+          </div>
+          <div class="mt-8 pt-4 border-t border-[#E5DEC9]/80 flex items-center justify-between">
+            <div>
+              <span class="text-[10px] uppercase text-[#8C7A6B] block">Harga</span>
+              <span class="text-lg font-bold text-[#D97736]">Rp 58.000</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ITEM 3 -->
+        <div data-kat="main-course" class="box-menu bg-[#F9F5F0] rounded-[2rem] p-6 border-2 border-[#E5DEC9] shadow-xl hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between relative group">
+          <div>
+            <div class="relative h-48 rounded-2xl overflow-hidden bg-[#EFEAE1] mb-5 shadow-inner">
+              <img src="image/ayam_panggang.jfif" alt="Ayam Panggang Sahabat Rasa" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+            </div>
+            <div class="space-y-2">
+              <span class="text-[11px] font-bold tracking-widest uppercase text-[#3B5249] bg-[#3B5249]/10 px-2.5 py-1 rounded-md">Main Course</span>
+              <h3 class="text-xl font-bold text-[#30251F] group-hover:text-[#D97736] transition-colors">Ayam Panggang Sahabat Rasa</h3>
+              <p class="text-xs text-[#6B5E53] leading-relaxed">Ayam kampung panggang bumbu kuning kemiri yang disajikan dengan lalapan serta sambal terasi dadak.</p>
+            </div>
+          </div>
+          <div class="mt-8 pt-4 border-t border-[#E5DEC9]/80 flex items-center justify-between">
+            <div>
+              <span class="text-[10px] uppercase text-[#8C7A6B] block">Harga</span>
+              <span class="text-lg font-bold text-[#D97736]">Rp 35.000</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ==================== 2. APPETIZER ==================== -->
+        <!-- ITEM 4 -->
+        <div data-kat="appetizer" class="box-menu bg-[#F9F5F0] rounded-[2rem] p-6 border-2 border-[#E5DEC9] shadow-xl hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between relative group">
+          <span class="absolute -top-3 right-6 bg-[#D97736] text-white text-[10px] font-bold px-3 py-1 rounded-full shadow-md uppercase tracking-wider z-10">
+            Best Seller
+          </span>
+          <div>
+            <div class="relative h-48 rounded-2xl overflow-hidden bg-[#EFEAE1] mb-5 shadow-inner">
+              <img src="image/cireng.jpeg" alt="Cireng Rujak Teman Langkah" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+            </div>
+            <div class="space-y-2">
+              <span class="text-[11px] font-bold tracking-widest uppercase text-[#3B5249] bg-[#3B5249]/10 px-2.5 py-1 rounded-md">Appetizer</span>
+              <h3 class="text-xl font-bold text-[#30251F] group-hover:text-[#D97736] transition-colors">Cireng Rujak Teman Langkah</h3>
+              <p class="text-xs text-[#6B5E53] leading-relaxed">Cireng renyah di luar dan lembut di dalam dengan cocolan sambal rujak gula aren dan irisan kecombrang.</p>
+            </div>
+          </div>
+          <div class="mt-8 pt-4 border-t border-[#E5DEC9]/80 flex items-center justify-between">
+            <div>
+              <span class="text-[10px] uppercase text-[#8C7A6B] block">Harga</span>
+              <span class="text-lg font-bold text-[#D97736]">Rp 20.000</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ITEM 5 -->
+        <div data-kat="appetizer" class="box-menu bg-[#F9F5F0] rounded-[2rem] p-6 border-2 border-[#E5DEC9] shadow-xl hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between relative group">
+          <div>
+            <div class="relative h-48 rounded-2xl overflow-hidden bg-[#EFEAE1] mb-5 shadow-inner">
+              <img src="image/cemilan_mendoan.jfif" alt="Platter Camilan Sagama" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+            </div>
+            <div class="space-y-2">
+              <span class="text-[11px] font-bold tracking-widest uppercase text-[#3B5249] bg-[#3B5249]/10 px-2.5 py-1 rounded-md">Appetizer</span>
+              <h3 class="text-xl font-bold text-[#30251F] group-hover:text-[#D97736] transition-colors">Platter Camilan Sagama</h3>
+              <p class="text-xs text-[#6B5E53] leading-relaxed">Piring camilan untuk dinikmati bersama berisi tempe mendoan, tahu isi sayur, dan bakwan jagung hangat dengan saus kacang.</p>
+            </div>
+          </div>
+          <div class="mt-8 pt-4 border-t border-[#E5DEC9]/80 flex items-center justify-between">
+            <div>
+              <span class="text-[10px] uppercase text-[#8C7A6B] block">Harga</span>
+              <span class="text-lg font-bold text-[#D97736]">Rp 32.000</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ITEM 6 -->
+        <div data-kat="appetizer" class="box-menu bg-[#F9F5F0] rounded-[2rem] p-6 border-2 border-[#E5DEC9] shadow-xl hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between relative group">
+          <div>
+            <div class="relative h-48 rounded-2xl overflow-hidden bg-[#EFEAE1] mb-5 shadow-inner">
+              <img src="image/pisang.jfif" alt="Pisang Karamel Gula Aren" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+            </div>
+            <div class="space-y-2">
+              <span class="text-[11px] font-bold tracking-widest uppercase text-[#3B5249] bg-[#3B5249]/10 px-2.5 py-1 rounded-md">Appetizer</span>
+              <h3 class="text-xl font-bold text-[#30251F] group-hover:text-[#D97736] transition-colors">Pisang Karamel Gula Aren</h3>
+              <p class="text-xs text-[#6B5E53] leading-relaxed">Pisang tanduk panggang mentega dengan siraman gula aren karamel dan taburan kacang sangrai.</p>
+            </div>
+          </div>
+          <div class="mt-8 pt-4 border-t border-[#E5DEC9]/80 flex items-center justify-between">
+            <div>
+              <span class="text-[10px] uppercase text-[#8C7A6B] block">Harga</span>
+              <span class="text-lg font-bold text-[#D97736]">Rp 22.000</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ==================== 3. DESSERT ==================== -->
+        <!-- ITEM 7 -->
+        <div data-kat="dessert" class="box-menu bg-[#F9F5F0] rounded-[2rem] p-6 border-2 border-[#E5DEC9] shadow-xl hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between relative group">
+          <span class="absolute -top-3 right-6 bg-[#D97736] text-white text-[10px] font-bold px-3 py-1 rounded-full shadow-md uppercase tracking-wider z-10">
+            Best Seller
+          </span>
+          <div>
+            <div class="relative h-48 rounded-2xl overflow-hidden bg-[#EFEAE1] mb-5 shadow-inner">
+              <img src="image/puding_pandan.jpeg" alt="Puding Pandan Langkah Manis" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+            </div>
+            <div class="space-y-2">
+              <span class="text-[11px] font-bold tracking-widest uppercase text-[#3B5249] bg-[#3B5249]/10 px-2.5 py-1 rounded-md">Dessert</span>
+              <h3 class="text-xl font-bold text-[#30251F] group-hover:text-[#D97736] transition-colors">Puding Pandan Langkah Manis</h3>
+              <p class="text-xs text-[#6B5E53] leading-relaxed">Puding lapis pandan wangi dan santan gurih yang disajikan bersama saus gula merah kental.</p>
+            </div>
+          </div>
+          <div class="mt-8 pt-4 border-t border-[#E5DEC9]/80 flex items-center justify-between">
+            <div>
+              <span class="text-[10px] uppercase text-[#8C7A6B] block">Harga</span>
+              <span class="text-lg font-bold text-[#D97736]">Rp 20.000</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ITEM 8 -->
+        <div data-kat="dessert" class="box-menu bg-[#F9F5F0] rounded-[2rem] p-6 border-2 border-[#E5DEC9] shadow-xl hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between relative group">
+          <div>
+            <div class="relative h-48 rounded-2xl overflow-hidden bg-[#EFEAE1] mb-5 shadow-inner">
+              <img src="image/kue_lumpur.jfif" alt="Kue Lumpur Kelapa Muda" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+            </div>
+            <div class="space-y-2">
+              <span class="text-[11px] font-bold tracking-widest uppercase text-[#3B5249] bg-[#3B5249]/10 px-2.5 py-1 rounded-md">Dessert</span>
+              <h3 class="text-xl font-bold text-[#30251F] group-hover:text-[#D97736] transition-colors">Kue Lumpur Kelapa Muda</h3>
+              <p class="text-xs text-[#6B5E53] leading-relaxed">Kue panggang lembut beraroma pandan dan vanila dengan potongan kelapa muda segar.</p>
+            </div>
+          </div>
+          <div class="mt-8 pt-4 border-t border-[#E5DEC9]/80 flex items-center justify-between">
+            <div>
+              <span class="text-[10px] uppercase text-[#8C7A6B] block">Harga</span>
+              <span class="text-lg font-bold text-[#D97736]">Rp 18.000</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ITEM 9 -->
+        <div data-kat="dessert" class="box-menu bg-[#F9F5F0] rounded-[2rem] p-6 border-2 border-[#E5DEC9] shadow-xl hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between relative group">
+          <div>
+            <div class="relative h-48 rounded-2xl overflow-hidden bg-[#EFEAE1] mb-5 shadow-inner">
+              <img src="image/ketan.jfif" alt="Es Kacang Merah Sagama" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+            </div>
+            <div class="space-y-2">
+              <span class="text-[11px] font-bold tracking-widest uppercase text-[#3B5249] bg-[#3B5249]/10 px-2.5 py-1 rounded-md">Dessert</span>
+              <h3 class="text-xl font-bold text-[#30251F] group-hover:text-[#D97736] transition-colors">Es Kacang Merah Sagama</h3>
+              <p class="text-xs text-[#6B5E53] leading-relaxed">Sajian penutup manis berisi kacang merah empuk, potongan nangka, es serut, dan susu kental manis.</p>
+            </div>
+          </div>
+          <div class="mt-8 pt-4 border-t border-[#E5DEC9]/80 flex items-center justify-between">
+            <div>
+              <span class="text-[10px] uppercase text-[#8C7A6B] block">Harga</span>
+              <span class="text-lg font-bold text-[#D97736]">Rp 24.000</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ==================== 4. MINUMAN COFFEE ==================== -->
+        <!-- ITEM 10 -->
+        <div data-kat="coffee" class="box-menu bg-[#F9F5F0] rounded-[2rem] p-6 border-2 border-[#E5DEC9] shadow-xl hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between relative group">
+          <span class="absolute -top-3 right-6 bg-[#D97736] text-white text-[10px] font-bold px-3 py-1 rounded-full shadow-md uppercase tracking-wider z-10">
+            Best Seller
+          </span>
+          <div>
+            <div class="relative h-48 rounded-2xl overflow-hidden bg-[#EFEAE1] mb-5 shadow-inner">
+              <img src="image/kopilangkah_pertama.jpeg" alt="Kopi Langkah Pertama" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+            </div>
+            <div class="space-y-2">
+              <span class="text-[11px] font-bold tracking-widest uppercase text-[#3B5249] bg-[#3B5249]/10 px-2.5 py-1 rounded-md">Minuman Coffee</span>
+              <h3 class="text-xl font-bold text-[#30251F] group-hover:text-[#D97736] transition-colors">Kopi Langkah Pertama (Es Kopi Susu Sagama)</h3>
+              <p class="text-xs text-[#6B5E53] leading-relaxed">Perpaduan espresso kopi lokal, susu segar creamy, dan gula aren pilihan racikan khas Sagama Rasa.</p>
+            </div>
+          </div>
+          <div class="mt-8 pt-4 border-t border-[#E5DEC9]/80 flex items-center justify-between">
+            <div>
+              <span class="text-[10px] uppercase text-[#8C7A6B] block">Harga</span>
+              <span class="text-lg font-bold text-[#D97736]">Rp 24.000</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ITEM 11 -->
+        <div data-kat="coffee" class="box-menu bg-[#F9F5F0] rounded-[2rem] p-6 border-2 border-[#E5DEC9] shadow-xl hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between relative group">
+          <div>
+            <div class="relative h-48 rounded-2xl overflow-hidden bg-[#EFEAE1] mb-5 shadow-inner">
+              <img src="image/kopi_hitam.avif" alt="Kopi Rempah Peneman Senja" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+            </div>
+            <div class="space-y-2">
+              <span class="text-[11px] font-bold tracking-widest uppercase text-[#3B5249] bg-[#3B5249]/10 px-2.5 py-1 rounded-md">Minuman Coffee</span>
+              <h3 class="text-xl font-bold text-[#30251F] group-hover:text-[#D97736] transition-colors">Kopi Rempah Peneman Senja</h3>
+              <p class="text-xs text-[#6B5E53] leading-relaxed">Kopi hitam pilihan yang diseduh bersama jahe merah, kapulaga, dan kayu manis hangat.</p>
+            </div>
+          </div>
+          <div class="mt-8 pt-4 border-t border-[#E5DEC9]/80 flex items-center justify-between">
+            <div>
+              <span class="text-[10px] uppercase text-[#8C7A6B] block">Harga</span>
+              <span class="text-lg font-bold text-[#D97736]">Rp 25.000</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ITEM 12 -->
+        <div data-kat="coffee" class="box-menu bg-[#F9F5F0] rounded-[2rem] p-6 border-2 border-[#E5DEC9] shadow-xl hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between relative group">
+          <div>
+            <div class="relative h-48 rounded-2xl overflow-hidden bg-[#EFEAE1] mb-5 shadow-inner">
+              <img src="image/gula aren.png" alt="Kopi Susu Gula Aren Panas" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+            </div>
+            <div class="space-y-2">
+              <span class="text-[11px] font-bold tracking-widest uppercase text-[#3B5249] bg-[#3B5249]/10 px-2.5 py-1 rounded-md">Minuman Coffee</span>
+              <h3 class="text-xl font-bold text-[#30251F] group-hover:text-[#D97736] transition-colors">Kopi Susu Gula Aren Panas</h3>
+              <p class="text-xs text-[#6B5E53] leading-relaxed">Seduhan kopi susu hangat dengan rasa manis gula aren yang lembut dan menenangkan.</p>
+            </div>
+          </div>
+          <div class="mt-8 pt-4 border-t border-[#E5DEC9]/80 flex items-center justify-between">
+            <div>
+              <span class="text-[10px] uppercase text-[#8C7A6B] block">Harga</span>
+              <span class="text-lg font-bold text-[#D97736]">Rp 22.000</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ==================== 5. MINUMAN NON-COFFEE ==================== -->
+        <!-- ITEM 13 -->
+        <div data-kat="non-coffee" class="box-menu bg-[#F9F5F0] rounded-[2rem] p-6 border-2 border-[#E5DEC9] shadow-xl hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between relative group">
+          <span class="absolute -top-3 right-6 bg-[#D97736] text-white text-[10px] font-bold px-3 py-1 rounded-full shadow-md uppercase tracking-wider z-10">
+            Best Seller
+          </span>
+          <div>
+            <div class="relative h-48 rounded-2xl overflow-hidden bg-[#EFEAE1] mb-5 shadow-inner">
+              <img src="image/teh.jpeg" alt="Teh Serai Melati Sagama" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+            </div>
+            <div class="space-y-2">
+              <span class="text-[11px] font-bold tracking-widest uppercase text-[#3B5249] bg-[#3B5249]/10 px-2.5 py-1 rounded-md">Minuman Non-Coffee</span>
+              <h3 class="text-xl font-bold text-[#30251F] group-hover:text-[#D97736] transition-colors">Teh Serai Melati Sagama</h3>
+              <p class="text-xs text-[#6B5E53] leading-relaxed">Seduhan teh melati harum berpadu serai segar dan perasan jeruk nipis yang menyegarkan.</p>
+            </div>
+          </div>
+          <div class="mt-8 pt-4 border-t border-[#E5DEC9]/80 flex items-center justify-between">
+            <div>
+              <span class="text-[10px] uppercase text-[#8C7A6B] block">Harga</span>
+              <span class="text-lg font-bold text-[#D97736]">Rp 20.000</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ITEM 14 -->
+        <div data-kat="non-coffee" class="box-menu bg-[#F9F5F0] rounded-[2rem] p-6 border-2 border-[#E5DEC9] shadow-xl hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between relative group">
+          <div>
+            <div class="relative h-48 rounded-2xl overflow-hidden bg-[#EFEAE1] mb-5 shadow-inner">
+              <img src="image/wedang.jfif" alt="Wedang Jahe Sekawan" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+            </div>
+            <div class="space-y-2">
+              <span class="text-[11px] font-bold tracking-widest uppercase text-[#3B5249] bg-[#3B5249]/10 px-2.5 py-1 rounded-md">Minuman Non-Coffee</span>
+              <h3 class="text-xl font-bold text-[#30251F] group-hover:text-[#D97736] transition-colors">Wedang Jahe Sekawan</h3>
+              <p class="text-xs text-[#6B5E53] leading-relaxed">Minuman herbal hangat dari jahe merah bakar, serai, daun pandan, dan gula batu.</p>
+            </div>
+          </div>
+          <div class="mt-8 pt-4 border-t border-[#E5DEC9]/80 flex items-center justify-between">
+            <div>
+              <span class="text-[10px] uppercase text-[#8C7A6B] block">Harga</span>
+              <span class="text-lg font-bold text-[#D97736]">Rp 22.000</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ITEM 15 -->
+        <div data-kat="non-coffee" class="box-menu bg-[#F9F5F0] rounded-[2rem] p-6 border-2 border-[#E5DEC9] shadow-xl hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between relative group">
+          <div>
+            <div class="relative h-48 rounded-2xl overflow-hidden bg-[#EFEAE1] mb-5 shadow-inner">
+              <img src="image/coklat.jfif" alt="Cokelat Rempah Hangat" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+            </div>
+            <div class="space-y-2">
+              <span class="text-[11px] font-bold tracking-widest uppercase text-[#3B5249] bg-[#3B5249]/10 px-2.5 py-1 rounded-md">Minuman Non-Coffee</span>
+              <h3 class="text-xl font-bold text-[#30251F] group-hover:text-[#D97736] transition-colors">Cokelat Rempah Hangat</h3>
+              <p class="text-xs text-[#6B5E53] leading-relaxed">Minuman cokelat pekat dengan sentuhan kayu manis dan susu hangat untuk menemani santai.</p>
+            </div>
+          </div>
+          <div class="mt-8 pt-4 border-t border-[#E5DEC9]/80 flex items-center justify-between">
+            <div>
+              <span class="text-[10px] uppercase text-[#8C7A6B] block">Harga</span>
+              <span class="text-lg font-bold text-[#D97736]">Rp 25.000</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= JAVASCRIPT INTERAKTIF ================= -->
+  <script>
+    // 1. Fungsi Filter Kategori
+    function filterAesthetic(kategori, tombolDipilih) {
+      const semuaTombol = document.querySelectorAll('.btn-kat');
+      semuaTombol.forEach(btn => {
+        btn.classList.remove('bg-[#F9F5F0]', 'text-[#3B5249]', 'shadow-md');
+        btn.classList.add('text-[#E6ECE9]', 'hover:text-[#F9F5F0]', 'hover:bg-[#F9F5F0]/10');
+      });
+
+      tombolDipilih.classList.remove('text-[#E6ECE9]', 'hover:text-[#F9F5F0]', 'hover:bg-[#F9F5F0]/10');
+      tombolDipilih.classList.add('bg-[#F9F5F0]', 'text-[#3B5249]', 'shadow-md');
+
+      const semuaBox = document.querySelectorAll('.box-menu');
+      semuaBox.forEach(box => {
+        const kategoriBox = box.getAttribute('data-kat');
+        if (kategori === 'semua' || kategoriBox === kategori) {
+          box.classList.remove('hidden');
+          box.classList.add('flex');
+        } else {
+          box.classList.add('hidden');
+          box.classList.remove('flex');
+        }
+      });
+    }
+
+    // 2. Fungsi Buka/Tutup Menu Mobile (☰)
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobileMenu');
+      if (menu.classList.contains('hidden')) {
+        menu.classList.remove('hidden');
+        menu.classList.add('flex');
+      } else {
+        menu.classList.add('hidden');
+        menu.classList.remove('flex');
+      }
+    }
+  </script>
+
+  <!-- FOOTER -->
+<footer class="bg-[#2c3f38] text-[#F9F5F0] border-t border-[#F9F5F0]/15 px-6 md:px-16 pt-14 pb-8">
+  <div class="max-w-7xl mx-auto">
+
+    <!-- ATAS: BRAND, NAVIGASI, & KONTAK -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-[#F9F5F0]/15">
+
+      <!-- 1. BRAND & DESKRIPSI -->
+      <div class="lg:col-span-5 space-y-4">
+        <a href="index.html" class="inline-flex items-center gap-3">
+          <img src="image/logo.jpeg" alt="Logo Sagama Rasa"
+            class="w-11 h-11 object-cover rounded-full border-2 border-[#F9F5F0]/80">
+          <div class="leading-tight">
+            <span class="block text-xl md:text-2xl font-bold text-[#F2994A]">
+              Sagama <span class="text-[#F9F5F0]">Rasa</span>
+            </span>
+            <span class="block text-[10px] tracking-widest uppercase text-[#C9D6D0]">
+              Authentic Taste
+            </span>
+          </div>
+        </a>
+        <p class="text-sm text-[#F9F5F0]/75 leading-relaxed max-w-sm">
+          Menemani setiap langkah dan cerita di meja makan dengan hidangan hangat, kopi pilihan, serta ruang nyaman untuk kebersamaan.
+        </p>
+      </div>
+
+      <!-- 2. JELAJAHI HALAMAN -->
+      <div class="lg:col-span-3 space-y-3">
+        <h3 class="text-xs font-bold uppercase tracking-wider text-[#F2994A]">Jelajahi</h3>
+        <ul class="space-y-2.5 text-sm text-[#F9F5F0]/80">
+          <li><a href="index.html" class="hover:text-[#F2994A] transition">Beranda</a></li>
+          <li><a href="menu.html" class="hover:text-[#F2994A] transition">Daftar Menu</a></li>
+          <li><a href="galeri.html" class="hover:text-[#F2994A] transition">Galeri &amp; Suasana</a></li>
+          <li><a href="promo.html" class="hover:text-[#F2994A] transition">Promo &amp; Cerita Rasa</a></li>
+          <li><a href="tentang.html" class="hover:text-[#F2994A] transition">Tentang Kami</a></li>
+        </ul>
+      </div>
+
+      <!-- 3. JAM BUKA & RESERVASI -->
+      <div class="lg:col-span-4 space-y-3">
+        <h3 class="text-xs font-bold uppercase tracking-wider text-[#F2994A]">Jam Buka &amp; Reservasi</h3>
+        <div class="text-sm text-[#F9F5F0]/80 space-y-2">
+          <p>Setiap Hari: <span class="font-semibold text-[#F9F5F0]">09.00 – 22.00 WIB</span></p>
+          <p>Kapasitas Total: <span class="font-semibold text-[#F9F5F0]">± 125 Orang</span></p>
+        </div>
+        <div class="pt-2">
+          <a href="https://wa.me/6282125689589?text=Halo%20Sagama%20Rasa,%20saya%20ingin%20bertanya%20informasi%20dan%20reservasi"
+            target="_blank"
+            class="inline-flex items-center gap-2 bg-[#D97736] hover:bg-[#c26528] text-white px-5 py-2.5 rounded-full text-sm font-semibold transition">
+            Chat WhatsApp
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- BAWAH: COPYRIGHT -->
+    <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-[#F9F5F0]/65">
+      <p>&copy; 2026 <span class="font-semibold text-[#F9F5F0]">Sagama Rasa</span>. Hak cipta dilindungi.</p>
+      <p>Ruang Hangat untuk Setiap Cerita di Meja Makan</p>
+    </div>
+
+  </div>
+</footer>
+
+</body>
+</html>
